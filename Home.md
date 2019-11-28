@@ -7,6 +7,7 @@
 * **接入AdX**
 
 [对接流程](https://github.com/wshg0809/xmadx/wiki/%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B)
+[实时协议](https://github.com/wshg0809/xmadx/wiki/%E5%AE%9E%E6%97%B6%E5%8D%8F%E8%AE%AE)
 
 * **Q&A**
 
