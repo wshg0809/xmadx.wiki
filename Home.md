@@ -16,6 +16,8 @@
 
 [物料上传API（可选）](https://github.com/wshg0809/xmadx/wiki/%E7%89%A9%E6%96%99%E4%B8%8A%E4%BC%A0API%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89)
 
+[部署要求](https://github.com/wshg0809/xmadx/wiki/%E9%83%A8%E7%BD%B2%E8%A6%81%E6%B1%82)
+
 <br>
 
 ## 数据监测
