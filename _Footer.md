@@ -1,1 +1,1 @@
-喜马拉雅广告交易平台（AdX）
+喜马拉雅广告交易平台（AdX）。沟通合作联系：qing.xie@ximalaya.com;yinxiang.wang@ximalaya.com
