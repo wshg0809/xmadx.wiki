@@ -14,6 +14,6 @@
 
 * [**监测规范**](https://github.com/wshg0809/xmadx/wiki/%E7%9B%91%E6%B5%8B%E8%A7%84%E8%8C%83)
 
-## Q&A
+## FAQ
 
 * [**常见问题**](https://github.com/wshg0809/xmadx/wiki/Q&A)
