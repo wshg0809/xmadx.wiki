@@ -26,7 +26,7 @@
 
 <br>
 
-## Q&A
+## FAQ
 
 [常见问题](https://github.com/wshg0809/xmadx/wiki/Q&A)
 
