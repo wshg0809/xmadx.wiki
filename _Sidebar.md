@@ -9,6 +9,7 @@
 * [**资源映射**](https://github.com/wshg0809/xmadx/wiki/%E8%B5%84%E6%BA%90%E6%98%A0%E5%B0%84)
 * [**物料上传API（可选）**](https://github.com/wshg0809/xmadx/wiki/%E7%89%A9%E6%96%99%E4%B8%8A%E4%BC%A0API%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89)
 * [**部署要求**](https://github.com/wshg0809/xmadx/wiki/%E9%83%A8%E7%BD%B2%E8%A6%81%E6%B1%82)
+* [**声音贴片接入指引**](https://github.com/wshg0809/xmadx/wiki/%E5%A3%B0%E9%9F%B3%E8%B4%B4%E7%89%87%E4%BD%8D%E7%BD%AE%E6%8E%A5%E5%85%A5%E6%8C%87%E5%BC%95)
 
 ## 数据监测
 
