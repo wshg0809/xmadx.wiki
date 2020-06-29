@@ -64,7 +64,7 @@ sign = md5(dspId + secret + time)。
 请求参数示例：
 
 `{
-	"dspId":10032,
+	"dspId":11111,
 	"reportDatas":[
 		{
 			"appId":"123456",
