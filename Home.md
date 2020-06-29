@@ -26,6 +26,9 @@
 
 <br>
 
+## 数据报表
+[收益数据推送接口文档](https://github.com/wshg0809/xmadx/wiki/DSP%E6%94%B6%E7%9B%8A%E6%8A%A5%E8%A1%A8%E6%95%B0%E6%8D%AE%E7%BB%9F%E4%B8%80%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
+
 ## FAQ
 
 [常见问题](https://github.com/wshg0809/xmadx/wiki/Q&A)
