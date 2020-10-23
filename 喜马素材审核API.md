@@ -38,13 +38,13 @@ DSP上传待投放物料->喜马审核->DSP查询物料审核结果
 
 HTTP Method：
 
-POST请求
+    POST请求
 
 HTTP Header ：
 
-Content-Type：application/json;charset=utf-8
+    Content-Type：application/json;charset=utf-8
 
-sign：具体生成规则见第4条
+    sign：具体生成规则见第4条
 
 ## 3、**API通用参数：**
 
@@ -160,7 +160,7 @@ retData内容详细：
 
 | 参数名称 | 参数类型     | 参数描述  |
 | ---- | -------- | ----- |
-| data | Object[] | 最多10个 |
+| data | Object[] | 最多10个（待定） |
 
 data内容详细：
 
@@ -675,14 +675,45 @@ retData内容详细：
 | 时间戳                    | __TS__                      | 精确到毫秒级，例如：1589168735000                               |
 
 ## 4、各资源位样式对应刊例key值：
-
-| 资源位名称 | 资源位样式类型 | 资源位样式    | 对应key值                                                                                                                                                |
-| ----- | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 开机大图  | 静态图     | 非全屏静态图3秒 | 只包含一个key，1、静态图主图：imageKey：cover                                                                                                                       |
-|       |         | 全屏静态图3秒  |                                                                                                                                                       |
-|       | gif     | 非全屏gif4秒 | 包含两个key，1、gif主图：imageKey：dynamicCover2、静态备胎图：imageKey：cover                                                                                           |
-|       |         | 全屏gif4秒  |                                                                                                                                                       |
-|       | 视频      | 非全屏视频5秒  | 包含两个key，1、视频主图：videoKey：videoCover2、静态备胎图：imageKey：cover                                                                                              |
-|       |         | 全屏视频5秒   |                                                                                                                                                       |
-|       | 联合霸屏    | 联合霸屏     | 包含五个key：1、开机视频主图：videoKey：videoCover2、开机静态备胎图：imageKey：cover3、巨幕视频主图：videoKey：giantVideoCover4、巨幕静态备胎图：imageKey：giantCover5、巨幕定帧图：imageKey：frameCover |
-
+<table>
+<thead>
+  <tr>
+    <th>资源位名称</th>
+    <th>资源位样式类型</th>
+    <th>资源位样式</th>
+    <th>对应key值</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="7">开机大图</td>
+    <td rowspan="2">静态图</td>
+    <td>非全屏静态图3秒</td>
+    <td rowspan="2">只包含一个key，<br>1、静态图主图：<br>imageKey：cover</td>
+  </tr>
+  <tr>
+    <td>全屏静态图3秒</td>
+  </tr>
+  <tr>
+    <td rowspan="2">gif</td>
+    <td>非全屏gif4秒</td>
+    <td rowspan="2">包含两个key，<br>1、gif主图：<br>imageKey：dynamicCover<br>2、静态备胎图：<br>imageKey：cover</td>
+  </tr>
+  <tr>
+    <td>全屏gif4秒</td>
+  </tr>
+  <tr>
+    <td rowspan="2">视频</td>
+    <td>非全屏视频5秒</td>
+    <td rowspan="2">包含两个key，<br>1、视频主图：<br>videoKey：videoCover<br>2、静态备胎图：<br>imageKey：cover</td>
+  </tr>
+  <tr>
+    <td>全屏视频5秒</td>
+  </tr>
+  <tr>
+    <td>联合霸屏</td>
+    <td>联合霸屏</td>
+    <td>包含五个key：<br>1、开机视频主图：<br>videoKey：videoCover<br>2、开机静态备胎图：<br>imageKey：cover<br>3、巨幕视频主图：<br>videoKey：giantVideoCover<br>4、巨幕静态备胎图：<br>imageKey：giantCover<br>5、巨幕定帧图：<br>imageKey：frameCover</td>
+  </tr>
+</tbody>
+</table>
