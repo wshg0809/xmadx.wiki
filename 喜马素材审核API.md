@@ -32,7 +32,7 @@ DSP上传待投放物料->喜马审核->DSP查询物料审核结果
 
 1）测试环境： http://adx.test.ximalaya.com/ad-exchange-external-web/
 
-2）线上环境：http://adx.ximalaya.com/ ad-exchange-external-web/
+2）线上环境：http://adx.ximalaya.com/ad-exchange-external-web/
 
 ## 2、**API请求：**
 
@@ -137,7 +137,7 @@ retData内容详细：
 	"retCode": 200,
 	"retData": [{
 		"advertiserId": "1234",
-        "advertiserName":"浙江天猫技术有限公司"
+                "advertiserName":"浙江天猫技术有限公司"
 	}]
 }
 ```
@@ -168,9 +168,8 @@ data内容详细：
 | ------------------ | -------- | ---- | ------------------------------------------ |
 | dspOrderId         | string   | Y    | 广告创意素材id，dsp需保证该id在dsp侧的唯一性                |
 | advertiserId       | string   | Y    | 广告主id                                      |
-| positionId         | int      | Y    | 投放广告位id，广告位映射见资源映射表                        |
-| styleId            | int      | Y    | 投放样式id，样式映射表见样式映射表                         |
-| targetingUrl       | string   | Y    | 落地页地址，支持的宏替换见附表3                           |
+| styleId            | int      | Y    | 投放样式id，样式映射表见样式映射表（附表1）                        |
+| targetingUrl       | string   | Y    | 落地页地址，支持的宏替换见附表2                        |
 | dpUrl              | string   | N    | deeplink地址或universal link地址，喜马侧优先选择实时回复地址。 |
 | exposureMonitorUrl | string[] | N    | 曝光监测地址，喜马侧优先选择实时回复地址。                      |
 | clickMonitorUrl    | string[] | N    | 点击监测地址，喜马侧优先选择实时回复地址。                      |
@@ -246,7 +245,6 @@ a、开机全屏视频：
 	"data": [{
 		"dspOrderId": "qwertyuiopasdfghjkl",
 		"advertiserId":"1234",
-		"positionId": 1,
 		"styleId": 109,
 		"targetingUrl": "http://www.baidu.com",
 		"dpUrl": "",
@@ -304,7 +302,6 @@ b、评论页视频广告：
     "data": [
         {
             "dspOrderId": "qwertyuiopasdfghjkl",
-            "positionId": 123,
             "styleId": 12343,
             "targetingUrl": "http://www.baidu.com",
             "dpUrl": "",
@@ -404,7 +401,7 @@ b、评论页视频广告：
 
 | 参数名称 | 参数类型     | 参数描述  |
 | ---- | -------- | ----- |
-| data | Object[] | 最多10个 |
+| data | Object[] | 最多10个（待定） |
 
 data内容详细：
 
@@ -496,7 +493,7 @@ retData内容详细：
 
 | 参数名称 | 参数类型     | 参数描述  |
 | ---- | -------- | ----- |
-| data | Object[] | 最多10个 |
+| data | Object[] | 查询条件 |
 
 data内容详细：
 
@@ -516,7 +513,6 @@ retData内容详细：
 | 参数名称               | 参数类型     | 是否必填 | 参数描述                               |
 | ------------------ | -------- | ---- | ---------------------------------- |
 | dspOrderId         | string   | Y    | 需要修改的广告创意素材id                      |
-| positionId         | int      | Y    | 投放广告位id，广告位映射见资源映射表                |
 | styleId            | int      | Y    | 投放样式id，样式映射表见样式映射表                 |
 | targetingUrl       | string   | Y    | 落地页地址                              |
 | dpUrl              | string   | N    | deeplink地址或universal link地址        |
@@ -544,7 +540,6 @@ retData内容详细：
 {
 	"data": [{
 		"dspOrderId": "qwertyuiopasdfghjkl",
-		"positionId": 1,
 		"styleId": 109,
 		"targetingUrl": "http://www.baidu.com",
 		"dpUrl": "",
@@ -620,21 +615,7 @@ retData内容详细：
 
 # 六、附表：
 
-## 1、部分资源映射表：
-
-| 广告位ID | 广告位名称         |
-| ----- | ------------- |
-| 0     | 贴片广告          |
-| 1     | 开机广告          |
-| 6     | 二级分类原生广告      |
-| 17    | 分类推荐页底部banner |
-| 18    | 分类目录页banner   |
-| 28    | 首页大图广告        |
-| 66    | 焦点图           |
-| 70    | 播放页大图广告       |
-| 109   | 泡泡条广告         |
-
-## 2、部分样式映射表：
+## 1、部分样式映射表：
 
 | 样式ID  | 样式名称          | 对应广告位 |
 | ----- | ------------- | ----- |
@@ -659,7 +640,7 @@ retData内容详细：
 | 21    | 通栏弹幕          | 无声贴片  |
 | 22    | 通栏弹幕GIF       | 无声贴片  |
 
-## 3、喜马侧支持的宏替换：
+## 2、喜马侧支持的宏替换：
 
 | 宏含义                    | 宏名称                         | 规范与取值                                                 |
 | ---------------------- | --------------------------- | ----------------------------------------------------- |
@@ -674,7 +655,7 @@ retData内容详细：
 | APP名称                  | __APP__                     | 如果是中文，会使用UTF-8编码并进行URL encode(百分号转码)                  |
 | 时间戳                    | __TS__                      | 精确到毫秒级，例如：1589168735000                               |
 
-## 4、各资源位样式对应刊例key值：
+## 3、各资源位样式对应刊例key值：
 <table>
 <thead>
   <tr>
