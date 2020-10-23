@@ -219,7 +219,7 @@ Url内容详细：
 | materialSize | string | Y    | 素材尺寸大小，eg：1280*720 |
 | url          | string | Y    | 素材url              |
 
-PS：以上素材内容中key（videoKey、imageKey等），见附表4或与喜马技术人员对接。
+PS：以上素材内容中key（videoKey、imageKey等），见附表3或与喜马技术人员对接。
 
 2）返回字段：
 
