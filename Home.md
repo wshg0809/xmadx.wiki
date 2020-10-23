@@ -6,6 +6,12 @@
 
 <br>
 
+## 素材审核
+
+[素材审核API](https://github.com/wshg0809/xmadx/wiki/%E5%96%9C%E9%A9%AC%E7%B4%A0%E6%9D%90%E5%AE%A1%E6%A0%B8API)
+
+<br>
+
 ## 接入AdX
 
 [对接流程](https://github.com/wshg0809/xmadx/wiki/%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B)
