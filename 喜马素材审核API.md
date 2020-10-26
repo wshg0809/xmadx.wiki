@@ -384,7 +384,17 @@ b、评论页视频广告：
 }
 ```
 
-失败：
+失败1：
+
+```json
+{
+	"retCode": 201,
+	"errorCode": 1000,
+	"errorMsg": "dspId、time或者sign验证失败"
+}
+```
+
+失败2：
 
 ```json
 {
@@ -478,7 +488,17 @@ retData内容详细：
 }
 ```
 
-失败：
+失败1：
+
+```json
+{
+	"retCode": 201,
+	"errorCode": 1000,
+	"errorMsg": "dspId、time或者sign验证失败"
+}
+```
+
+失败2：
 
 ```json
 {
