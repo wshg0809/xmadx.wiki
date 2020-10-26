@@ -168,8 +168,8 @@ data内容详细：
 | ------------------ | -------- | ---- | ------------------------------------------ |
 | dspOrderId         | string   | Y    | 广告创意素材id，dsp需保证该id在dsp侧的唯一性                |
 | advertiserId       | string   | Y    | 广告主id                                      |
-| styleId            | int      | Y    | 投放样式id，样式映射表见样式映射表（附表1）                        |
-| targetingUrl       | string   | Y    | 落地页地址，支持的宏替换见附表2                        |
+| styleId            | int      | Y    | 投放样式id，样式映射表见地址      https://github.com/wshg0809/xmadx/wiki/%E8%B5%84%E6%BA%90%E6%98%A0%E5%B0%84                |
+| targetingUrl       | string   | Y    | 落地页地址，支持的宏替换见附表1                        |
 | dpUrl              | string   | N    | deeplink地址或universal link地址，喜马侧优先选择实时回复地址。 |
 | exposureMonitorUrl | string[] | N    | 曝光监测地址，喜马侧优先选择实时回复地址。                      |
 | clickMonitorUrl    | string[] | N    | 点击监测地址，喜马侧优先选择实时回复地址。                      |
@@ -219,7 +219,7 @@ Url内容详细：
 | materialSize | string | Y    | 素材尺寸大小，eg：1280*720 |
 | url          | string | Y    | 素材url              |
 
-PS：以上素材内容中key（videoKey、imageKey等），见附表3或与喜马技术人员对接。
+PS：以上素材内容中key（videoKey、imageKey等），见附表2或与喜马技术人员对接。
 
 2）返回字段：
 
@@ -245,7 +245,7 @@ a、开机全屏视频：
 	"data": [{
 		"dspOrderId": "qwertyuiopasdfghjkl",
 		"advertiserId":"1234",
-		"styleId": 109,
+		"styleId": 9,
 		"targetingUrl": "http://www.baidu.com",
 		"dpUrl": "",
 		"exposureMonitorUrl": [
@@ -540,7 +540,7 @@ retData内容详细：
 {
 	"data": [{
 		"dspOrderId": "qwertyuiopasdfghjkl",
-		"styleId": 109,
+		"styleId": 9,
 		"targetingUrl": "http://www.baidu.com",
 		"dpUrl": "",
 		"exposureMonitorUrl": [
@@ -615,32 +615,7 @@ retData内容详细：
 
 # 六、附表：
 
-## 1、部分样式映射表：
-
-| 样式ID  | 样式名称          | 对应广告位 |
-| ----- | ------------- | ----- |
-| 104   | 非全屏静态图3秒      | 开机    |
-| 105   | 全屏动态GIF4秒     | 开机    |
-| 106   | 非全屏动态GIF4秒    | 开机    |
-| 109   | 全屏视频5秒        | 开机    |
-| 110   | 非全屏视频5秒（有背景图） | 开机    |
-| 125   | 非全屏静态图4秒带动态浮层 | 开机    |
-| 129   | 开机长图          | 开机    |
-| 134   | 全屏静态图3秒       | 开机    |
-| 2807  | FEED广告        | 首页大图  |
-| 2816  | 大图样式          | 首页大图  |
-| 2817  | 三组图样式         | 首页大图  |
-| 2819  | 背景板           | 首页大图  |
-| 10928 | 泡泡条           | 泡泡条广告 |
-| 3     | 海报广告          | 无声贴片  |
-| 61    | 视频大图（含泡泡条）    | 有声贴片  |
-| 62    | 纯音贴           | 有声贴片  |
-| 16    | 通栏贴片          | 无声贴片  |
-| 20    | 通栏GIF         | 无声贴片  |
-| 21    | 通栏弹幕          | 无声贴片  |
-| 22    | 通栏弹幕GIF       | 无声贴片  |
-
-## 2、喜马侧支持的宏替换：
+## 1、喜马侧支持的宏替换：
 
 | 宏含义                    | 宏名称                         | 规范与取值                                                 |
 | ---------------------- | --------------------------- | ----------------------------------------------------- |
@@ -655,7 +630,7 @@ retData内容详细：
 | APP名称                  | __APP__                     | 如果是中文，会使用UTF-8编码并进行URL encode(百分号转码)                  |
 | 时间戳                    | __TS__                      | 精确到毫秒级，例如：1589168735000                               |
 
-## 3、各资源位样式对应刊例key值：
+## 2、各资源位样式对应刊例key值：
 <table>
 <thead>
   <tr>
