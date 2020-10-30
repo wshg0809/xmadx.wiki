@@ -547,7 +547,7 @@ retData内容详细：
 | clickMonitorUrl    | string[] | N    | 点击监测地址                             |
 | adContent          | Object   | Y    | 创意素材内容，包括视频、图片、文本等。                |
 | status             | int      | Y    | 审核状态（1：审核通过 2：审核未通过，3：待审核，4：创意不存在） |
-| checkInfo          | string   | N    | 审核意见                               |
+| auditMsg          | string   | N    | 审核意见                               |
 
 3）请求示例：
 
