@@ -567,6 +567,7 @@ retData内容详细：
 {
 	"data": [{
 		"dspOrderId": "qwertyuiopasdfghjkl",
+                "advertiserId":"1234"
 		"styleId": 9,
 		"targetingUrl": "http://www.baidu.com",
 		"dpUrl": "",
