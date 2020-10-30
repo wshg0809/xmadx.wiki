@@ -546,7 +546,7 @@ retData内容详细：
 | exposureMonitorUrl | string[] | N    | 曝光监测地址                             |
 | clickMonitorUrl    | string[] | N    | 点击监测地址                             |
 | adContent          | Object   | Y    | 创意素材内容，包括视频、图片、文本等。                |
-| status             | int      | Y    | 审核状态（1：审核通过 2：审核未通过，3：待审核，4：创意不存在） |
+| status             | int      | Y    | 审核状态（审核状态：0：免审 1：审核通过 2：审核未通过，3：待审核） |
 | auditMsg          | string   | N    | 审核意见                               |
 
 3）请求示例：
