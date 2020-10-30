@@ -548,6 +548,8 @@ retData内容详细：
 | adContent          | Object   | Y    | 创意素材内容，包括视频、图片、文本等。                |
 | status             | int      | Y    | 审核状态（审核状态：0：免审 1：审核通过 2：审核未通过，3：待审核） |
 | auditMsg          | string   | N    | 审核意见                               |
+| errorCode  | int    | 见描述  | 需要时返回，成功时不返回，失败返回具体错误码。 |
+| errorMsg   | string | 见描述  | 需要时返回，成功时不返回，失败返回错误具体描述 |
 
 3）请求示例：
 
