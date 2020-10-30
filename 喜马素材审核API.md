@@ -538,7 +538,8 @@ retData内容详细：
 
 | 参数名称               | 参数类型     | 是否必填 | 参数描述                               |
 | ------------------ | -------- | ---- | ---------------------------------- |
-| dspOrderId         | string   | Y    | 需要修改的广告创意素材id                      |
+| dspOrderId         | string   | Y    | 广告创意素材id                      |
+| advertiserId       | string   | Y    | 广告主id                                      |
 | styleId            | int      | Y    | 投放样式id，样式映射表见样式映射表                 |
 | targetingUrl       | string   | Y    | 落地页地址                              |
 | dpUrl              | string   | N    | deeplink地址或universal link地址        |
