@@ -210,13 +210,13 @@ Sound内容详细：
 | 参数名称     | 参数类型   | 是否必填 | 参数描述                   |
 | -------- | ------ | ---- | ---------------------- |
 | soundKey | string | Y    | 此组声音素材唯一标识，eg：soundUrl |
-| url      | string | Y    | 声音素材Url                |
+| urls      | Url Object[] | Y    | 声音素材Url，实际上只有一个              |
 
 Url内容详细：
 
 | 参数名称         | 参数类型   | 是否必填 | 参数描述               |
 | ------------ | ------ | ---- | ------------------ |
-| materialSize | string | Y    | 素材尺寸大小，eg：1280*720 |
+| materialSize | string | Y    | 素材尺寸大小（若不存在尺寸概念，可填空串），eg：1280*720 |
 | url          | string | Y    | 素材url              |
 
 PS：以上素材内容中key（videoKey、imageKey等），见附表2或与喜马技术人员对接。
