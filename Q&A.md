@@ -31,7 +31,7 @@
     * 安卓10 以下&以上设备，均支持并行回传
 
 9. 喜马拉雅各广告资源的QPS是多少？<br>
-  QPS在[部署要求](https://github.com/wshg0809/xmadx/wiki/%E9%83%A8%E7%BD%B2%E8%A6%81%E6%B1%82)中有列出
+   QPS在[部署要求](https://github.com/wshg0809/xmadx/wiki/%E9%83%A8%E7%BD%B2%E8%A6%81%E6%B1%82)中有列出
 
 10. 喜马拉雅客户端定位加密采用的坐标系是？<br>
-  * 喜马拉雅APP采用的是百度坐标系
+  喜马拉雅APP采用的是百度坐标系
