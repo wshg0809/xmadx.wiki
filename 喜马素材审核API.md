@@ -702,6 +702,55 @@ retData内容详细：
     <td>联合霸屏</td>
     <td>包含五个key：<br>1、开机视频主图：<br>videoKey：videoCover<br>2、开机静态备胎图：<br>imageKey：cover<br>3、巨幕视频主图：<br>videoKey：giantVideoCover<br>4、巨幕静态备胎图：<br>imageKey：giantCover<br>5、巨幕定帧图：<br>imageKey：frameCover</td>
   </tr>
+  <tr>
+    <td rowspan="3"><br><br><br><br><br><br><br><br><br><br><br><br><br>声音贴片</td>
+    <td><br>无声贴片-通栏贴片<br></td>
+    <td>无声通栏贴片</td>
+    <td>包含三个key，<br>1、主图片：<br>  imageKey：cover<br>2、标题：<br>  textKey：name<br>3、行动按钮文本：<br>  textKey: clickTitle</td>
+  </tr>
+  <tr>
+    <td><br><br><br><br><br>无声贴片-通栏弹幕</td>
+    <td>无声贴片-通栏弹幕</td>
+    <td>包含四个key，<br>1、主图片：<br>  imageKey: cover<br>2、泡泡条图片：<br>  imageKey: logo<br>3、标题：<br>  textKey：name<br>4、行动按钮文本：<br>  textKey: clickTitle<br></td>
+  </tr>
+  <tr>
+    <td><br><br><br><br><br>有声贴片-视频广告+泡泡条</td>
+    <td>有声贴片-视频广告+泡泡条</td>
+    <td>包含五个key，<br>1、主视频：<br>  videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>3、泡泡条图片：<br>&nbsp;&nbsp;imageKey: logo<br>4、泡泡条标题：<br>  textKey：newIconName<br>5、行动按钮文本：<br>  textKey: clickTitle</td>
+  </tr>
+  <tr>
+    <td>首页信息流</td>
+    <td>首页大图广告-FEED广告</td>
+    <td>首页大图广告-FEED广告</td>
+    <td>包含三个key，<br>1、主图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey: name<br>3、副标题：<br>&nbsp;&nbsp;textKey: description</td>
+  </tr>
+  <tr>
+    <td rowspan="3">播放页首位信息流</td>
+    <td>播放页大图广告-大图样式</td>
+    <td>播放页大图广告-大图样式</td>
+    <td>包含两个key，<br>1、主图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey: name</td>
+  </tr>
+  <tr>
+    <td>播放页大图广告-三组图样式</td>
+    <td>播放页大图广告-三组图样式</td>
+    <td>包含四个key，<br>1、左主图片：<br>  imageKey：leftCover<br>2、中主图片：<br>  imageKey：centerCover<br>3、右主图片：<br>  imageKey：rightCover<br>4、主标题：<br>  textKey: name</td>
+  </tr>
+  <tr>
+    <td>播放页大图广告-小图样式</td>
+    <td>播放页大图广告-小图样式</td>
+    <td>包含两个key，<br>1、主图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey: name</td>
+  </tr>
+  <tr>
+    <td rowspan="2">播放页评论广告位</td>
+    <td>评论广告位静态</td>
+    <td>评论广告位静态</td>
+    <td>包含五个key，<br>1、主图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
+  </tr>
+  <tr>
+    <td>评论广告位视频</td>
+    <td>评论广告位视频</td>
+    <td>包含六个key，<br>1、主视频：<br>&nbsp;&nbsp;videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
+  </tr>
 </tbody>
 </table>
 
