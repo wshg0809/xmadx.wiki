@@ -317,7 +317,7 @@ b、评论页视频广告：
             "adContent": {
                 "videos": [
                     {
-                        "videoKey": "videoUrl",
+                        "videoKey": "videoCover",
                         "urls": [
                             {
                                 "materialSize": "640*360",
@@ -360,7 +360,7 @@ b、评论页视频广告：
                         "content": "喜马拉雅"
                     },
                     {
-                        "textKey": "actionButtonText",
+                        "textKey": "clickTitle",
                         "content": "立即查看"
                     }
                 ],
