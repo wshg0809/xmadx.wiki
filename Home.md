@@ -1,3 +1,6 @@
+[关于喜马声音贴片改版的说明](https://github.com/wshg0809/xmadx/wiki/%E5%85%B3%E4%BA%8E%E5%96%9C%E9%A9%AC%E5%A3%B0%E9%9F%B3%E8%B4%B4%E7%89%87%E6%94%B9%E7%89%88%E7%9A%84%E8%AF%B4%E6%98%8E)
+
+
 该WIKI定义了喜马拉雅AdX与接入方（简称DSP）的对接标准及协议规范。
 
 ## 了解喜马拉雅AdX
