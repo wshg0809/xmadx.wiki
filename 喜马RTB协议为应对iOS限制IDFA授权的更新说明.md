@@ -11,7 +11,7 @@ caid|中广协iOS设备caid值，详情：http://www.china-caa.org/digital/caid/
 
 详见RTB protobuf协议：[rtb_proto.proto](https://github.com/wshg0809/xmadx/blob/master/rtb_proto.proto)
 
-![RTB协议更新字段](https://imagev2.xmcdn.com/storages/fccc-audiofreehighqps/1C/15/CMCoOR8ECSMlAAG5HwCKUW-_.jpeg)
+![RTB协议更新字段](https://imagev2.xmcdn.com/storages/cd18-audiofreehighqps/CE/67/CMCoOSYECSjPAAHEYQCKU2DE.jpeg)
 
 **宏替换支持：**
 
