@@ -11,4 +11,4 @@ caid|iOS设备 caid值，详情：http://www.china-caa.org/digital/caid/intro
 
 详见RTB protobuf协议：[rtb_proto.proto](https://github.com/wshg0809/xmadx/blob/master/rtb_proto.proto)
 
-![RTB协议更新字段](https://imagev2.xmcdn.com/storages/3c65-audiofreehighqps/1E/05/CMCoOSIECR6VAAHDSwCKT-UI.jpeg)
+![RTB协议更新字段](https://imagev2.xmcdn.com/storages/fccc-audiofreehighqps/1C/15/CMCoOR8ECSMlAAG5HwCKUW-_.jpeg)
