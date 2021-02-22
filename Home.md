@@ -1,3 +1,5 @@
+## [喜马RTB协议为应对iOS限制IDFA授权的更新说明](https://github.com/wshg0809/xmadx/wiki/%E5%96%9C%E9%A9%ACRTB%E5%8D%8F%E8%AE%AE%E4%B8%BA%E5%BA%94%E5%AF%B9iOS%E9%99%90%E5%88%B6IDFA%E6%8E%88%E6%9D%83%E7%9A%84%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E)
+
 该WIKI定义了喜马拉雅AdX与接入方（简称DSP）的对接标准及协议规范。
 
 ## 了解喜马拉雅AdX
