@@ -13,5 +13,6 @@ caid|iOS设备 caid值，详情：http://www.china-caa.org/digital/caid/intro
 
 ![RTB协议更新字段](https://imagev2.xmcdn.com/storages/fccc-audiofreehighqps/1C/15/CMCoOR8ECSMlAAG5HwCKUW-_.jpeg)
 
-宏替换支持：
-曝光、点击监测都支持CAID宏替换，CAID宏名称为：\_\_CAID\_\_
+**宏替换支持：**
+
+曝光、点击监测都支持CAID宏替换，CAID宏名称为：**\_\_CAID\_\_**
