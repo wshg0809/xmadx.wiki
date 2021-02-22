@@ -6,7 +6,7 @@
 
 字段名称|字段解释
 -------|---------
-idfalimit|iOS设备用户限制IDFA情况：<br>0:未确定，开发者尚未请求用户许可; <br> 1:受限制，用户主动关闭了IDFA追踪，所有APP都无法获取到IDFA; <br> 2: 被拒绝，弹窗后用户选择关闭IDFA授权，喜马自己生成了一个idfa；<br> 3.授权，可以继续获取IDFA
+idfalimit|iOS设备用户限制IDFA情况：<br>0:未确定，开发者尚未请求用户许可; <br> 1:受限制，用户开启了设备级别限制IDFA追踪; <br> 2: 被拒绝，弹窗后用户选择关闭IDFA授权，喜马自己生成了一个idfa；<br> 3.授权，可以继续获取IDFA
 caid|中广协iOS设备caid值，详情：http://www.china-caa.org/digital/caid/intro
 
 详见RTB protobuf协议：[rtb_proto.proto](https://github.com/wshg0809/xmadx/blob/master/rtb_proto.proto)
