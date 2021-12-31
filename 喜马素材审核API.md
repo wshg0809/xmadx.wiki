@@ -707,7 +707,7 @@ retData内容详细：
     <td>包含五个key：<br>1、开机视频主图：<br>videoKey：videoCover<br>2、开机静态备胎图：<br>imageKey：cover<br>3、巨幕视频主图：<br>videoKey：giantVideoCover<br>4、巨幕静态备胎图：<br>imageKey：giantCover<br>5、巨幕定帧图：<br>imageKey：frameCover</td>
   </tr>
   <tr>
-    <td rowspan="5"><br><br><br><br><br><br><br><br><br><br><br><br><br>声音贴片</td>
+    <td rowspan="6"><br><br><br><br><br><br><br><br><br><br><br><br><br>声音贴片</td>
     <td><br>无声贴片-通栏贴片<br></td>
     <td>无声通栏贴片</td>
     <td>包含三个key，<br>1、主图片：<br>  imageKey：cover<br>2、标题：<br>  textKey：name<br>3、行动按钮文本：<br>  textKey: clickTitle</td>
