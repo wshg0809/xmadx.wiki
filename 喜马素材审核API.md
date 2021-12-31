@@ -735,7 +735,7 @@ retData内容详细：
 <tr>
     <td><br><br><br><br><br>无声贴片-通栏撒花</td>
     <td>无声贴片-通栏撒花</td>
-    <td>包含两个key（撒花的花暂不支持DSP回传，由喜马后台配置），<br>1、主图片：<br>  imageKey: cover<br>2、标题：<br>  textKey：name</td>
+    <td>包含三个key，<br>1、主图片：<br>  imageKey: cover<br>2、撒花：<br> imageKey: logo<br>3、标题：<br>  textKey：name</td>
   </tr>
   <tr>
     <td>首页信息流</td>
