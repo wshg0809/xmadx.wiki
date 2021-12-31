@@ -732,6 +732,11 @@ retData内容详细：
     <td>有声贴片-竖版视频贴片</td>
     <td>包含六个key，<br>1、主视频：<br>  videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>3、logo图片：<br>&nbsp;&nbsp;imageKey: logo<br>4、主视频首帧：videoKey: videoFirstFrame<br>5、主标题： textKey: name<br>6、品牌名称： textKey: brandName</td>
   </tr>
+<tr>
+    <td><br><br><br><br><br>无声贴片-通栏撒花</td>
+    <td>无声贴片-通栏撒花</td>
+    <td>包含两个key（撒花的花暂不支持DSP回传，由喜马后台配置），<br>1、主图片：<br>  imageKey: cover<br>2、标题：<br>  textKey：name</td>
+  </tr>
   <tr>
     <td>首页信息流</td>
     <td>首页大图广告-FEED广告</td>
