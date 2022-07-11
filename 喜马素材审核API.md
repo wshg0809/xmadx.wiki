@@ -770,6 +770,11 @@ retData内容详细：
     <td>评论广告位视频</td>
     <td>包含六个key，<br>1、主视频：<br>&nbsp;&nbsp;videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
   </tr>
+<td rowspan="1">首页悬浮touch</td>
+    <td>高光tough</td>
+    <td>高光tough</td>
+    <td>包含两个key，<br>1、高光图片：<br>  imageKey: cover<br>2、touch图：<br>  imageKey: logo<br></td>
+  </tr>
 </tbody>
 </table>
 
