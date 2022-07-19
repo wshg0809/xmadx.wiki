@@ -774,7 +774,13 @@ retData内容详细：
     <td>高光tough</td>
     <td>高光tough</td>
     <td>包含两个key，<br>1、高光图片：<br>  imageKey: cover<br>2、touch图：<br>  imageKey: logo<br></td>
-  </tr>
+</tr>
+<tr>
+<td>激励视频</td>
+    <td>极速版激励视频-竖版全屏视频</td>
+    <td>极速版激励视频-竖版全屏视频</td>
+    <td>包含五个key，<br>1、主视频：<br>  videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>3、logo图片：<br>&nbsp;&nbsp;imageKey: logo<br>4、主标题： textKey: name<br>5、描述（副标题）： textKey: description</td>
+</tr>
 </tbody>
 </table>
 
